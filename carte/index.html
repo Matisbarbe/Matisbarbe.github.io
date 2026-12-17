@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Matis Barbe · Pilote automobile</title>
+<meta name="description" content="Matis Barbe, lauréat du premier Volant Jules Bianchi, champion de France X30 Senior 2026, pilote de la Bianchi Lagorce Racing Team en 2027.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0A1233;--ink:#0B0D12;--mute:#6B6F78;--line:#E6E6E1;--soft:#F4F4F1;--blue:#1537D6;--red:#E5372B;--ease:cubic-bezier(.22,.8,.24,1);
+--disp:"Inter Tight",ui-sans-serif,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;--body:"Inter",ui-sans-serif,system-ui,-apple-system,"Segoe UI",Arial,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:var(--body);background:var(--soft);color:var(--ink);-webkit-font-smoothing:antialiased;line-height:1.5}
+a{color:inherit;text-decoration:none}
+.card{max-width:480px;margin:0 auto;background:#fff;min-height:100svh;box-shadow:0 0 0 1px var(--line)}
+.top{position:relative;height:min(62svh,520px);overflow:hidden;background:var(--navy)}
+.top img{width:100%;height:100%;object-fit:cover;object-position:50% 0%;transform:scale(1.06);animation:settle 1.8s var(--ease) forwards}
+@keyframes settle{to{transform:none}}
+.top::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(10,18,51,.92) 0%,rgba(10,18,51,.35) 38%,rgba(10,18,51,0) 60%)}
+.stripe{position:absolute;left:0;right:0;top:0;height:4px;z-index:2;background:linear-gradient(90deg,var(--blue) 0 50%,var(--red) 50% 100%)}
+.id{position:absolute;z-index:2;left:24px;right:24px;bottom:22px;color:#fff}
+.num{display:inline-grid;place-items:center;height:26px;padding:0 9px;border-radius:7px;background:#fff;color:var(--ink);font-family:var(--disp);font-weight:700;font-size:13px;margin-bottom:12px}
+.id h1{font-family:var(--disp);font-weight:700;font-size:44px;letter-spacing:-.035em;line-height:1}
+.id p{margin-top:8px;font-size:15px;color:rgba(255,255,255,.82)}
+.body{padding:22px 20px 40px}
+.tags{display:grid;gap:8px}
+.tag{display:flex;align-items:center;gap:12px;padding:13px 14px;border-radius:12px;background:var(--soft);font-size:14.5px;font-weight:500}
+.tag b{display:inline-flex;align-items:center;justify-content:center;white-space:nowrap;line-height:1;min-width:38px;height:28px;padding:0 6px;border-radius:8px;background:var(--blue);color:#fff;font-family:var(--disp);font-size:13px;font-weight:700}
+.tag.r b{background:var(--ink)}
+.acts{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:18px}
+.act{display:flex;flex-direction:column;align-items:center;gap:8px;padding:16px 6px 14px;border-radius:14px;border:1px solid var(--line);font-size:13px;font-weight:600;transition:border-color .2s,transform .2s}
+.act:active{transform:scale(.97)}
+.act svg{width:24px;height:24px;color:var(--blue)}
+.big{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:10px;padding:18px 18px;border-radius:14px;background:var(--blue);color:#fff;font-weight:600;font-size:16px}
+.big small{display:block;font-weight:500;font-size:13px;color:rgba(255,255,255,.78);margin-top:2px}
+.big svg{width:20px;height:20px;flex:none}
+.big.dk{background:var(--navy)}
+.list{margin-top:26px;border-top:1px solid var(--line)}
+.li{display:flex;align-items:center;gap:14px;padding:15px 2px;border-bottom:1px solid var(--line);font-size:15px}
+.li span{color:var(--mute);font-size:13px;width:74px;flex:none}
+.li b{font-weight:500;word-break:break-word}
+h2{font-family:var(--disp);font-weight:700;font-size:26px;letter-spacing:-.03em;margin-top:40px}
+.sub{color:var(--mute);font-size:14.5px;margin-top:6px}
+.book{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;margin:16px -20px 0;padding:0 20px 6px;scrollbar-width:none}
+.book::-webkit-scrollbar{display:none}
+.book img{flex:none;width:78%;aspect-ratio:910/1287;object-fit:cover;border-radius:8px;scroll-snap-align:center;box-shadow:0 1px 0 var(--line),0 8px 24px -12px rgba(10,18,51,.35);background:var(--soft)}
+.hint{text-align:center;font-size:12.5px;color:var(--mute);margin-top:10px}
+.season{margin-top:16px;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.rd{display:flex;justify-content:space-between;gap:12px;padding:13px 16px;border-bottom:1px solid var(--line);font-size:14.5px}
+.rd:last-child{border-bottom:0}
+.rd b{font-weight:600}
+.rd span{color:var(--mute)}
+.rd.nx{background:#EEF1FF}.rd.nx b{color:var(--blue)}
+.q{margin-top:40px;padding:24px 22px;border-radius:14px;background:var(--navy);color:#fff}
+.q p{font-family:var(--disp);font-weight:600;font-size:20px;letter-spacing:-.02em;line-height:1.3}
+.q span{display:block;margin-top:12px;font-size:13px;color:rgba(255,255,255,.6)}
+.foot{margin-top:34px;text-align:center;font-size:12.5px;color:var(--mute)}
+.lb{position:fixed;inset:0;z-index:20;background:rgba(10,18,51,.94);display:none;align-items:center;justify-content:center;padding:16px}
+.lb.on{display:flex}
+.lb img{max-width:100%;max-height:100%;border-radius:6px}
+.lb button{position:absolute;top:14px;right:14px;height:38px;padding:0 14px;border-radius:999px;border:0;background:#fff;font:600 14px var(--body)}
+.rv{opacity:0;transform:translateY(14px);animation:rv .8s var(--ease) forwards;animation-delay:var(--d,0s)}
+@keyframes rv{to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;opacity:1!important;transform:none!important}}
+</style>
+</head>
+<body>
+<main class="card">
+  <div class="top">
+    <span class="stripe"></span>
+    <img src="img/volant.jpg" alt="Matis Barbe soulève le trophée du premier Volant Jules Bianchi, entouré de Philippe Bianchi et Franck Lagorce">
+    <div class="id">
+      <span class="num">#17</span>
+      <h1>Matis Barbe</h1>
+      <p>Pilote automobile · Bianchi Lagorce Racing Team</p>
+    </div>
+  </div>
+
+  <div class="body">
+    <div class="tags">
+      <div class="tag rv" style="--d:.1s"><b>1<span style="font-size:9px;margin-left:1px;align-self:flex-start;margin-top:7px">er</span></b>Lauréat du Volant Jules Bianchi 2026</div>
+      <div class="tag r rv" style="--d:.18s"><b>FR</b>Champion de France X30 Senior 2026</div>
+      <div class="tag r rv" style="--d:.26s"><b>2027</b>Proto Racing Series · 5 circuits européens</div>
+    </div>
+
+    <div class="acts rv" style="--d:.34s">
+      <a class="act" href="tel:+33652177536"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>Appeler</a>
+      <a class="act" href="mailto:barbe.matiskart@gmail.com?subject=Rencontre%20FFSA%20-%20Partenariat%202027"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>E-mail</a>
+      <a class="act" href="https://www.instagram.com/matis.barbe/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>Instagram</a>
+    </div>
+
+    <a class="big rv" style="--d:.42s" href="#book"><span>Voir mon book 2027<small>Mon projet et mes partenariats</small></span><svg viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+    <a class="big dk rv" style="--d:.5s" href="mailto:barbe.matiskart@gmail.com?subject=Partenariat%202027"><span>Devenir partenaire<small>Recevez mon dossier et parlons-en 10 minutes</small></span><svg viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+
+    <div class="list">
+      <a class="li" href="tel:+33652177536"><span>Téléphone</span><b>06 52 17 75 36</b></a>
+      <a class="li" href="mailto:barbe.matiskart@gmail.com"><span>E-mail</span><b>barbe.matiskart@gmail.com</b></a>
+      <a class="li" href="https://www.instagram.com/matis.barbe/" target="_blank" rel="noopener"><span>Instagram</span><b>@matis.barbe</b></a>
+      <div class="li"><span>Basé à</span><b>Aix-en-Provence</b></div>
+    </div>
+
+    <h2 id="book">Mon book 2027</h2>
+    <p class="sub">Faites défiler les pages. Touchez une page pour l'agrandir.</p>
+    <div class="book" id="bk"></div>
+    <p class="hint" id="bkn">1 / 10</p>
+
+    <h2>Saison 2027</h2>
+    <p class="sub">Funyo SP05 EVO n°17 · Bianchi Lagorce Racing Team</p>
+    <div class="season">
+      <div class="rd nx"><b>Barcelone</b><span>12 – 14 mars · ELMS</span></div>
+      <div class="rd"><b>Paul Ricard</b><span>21 – 23 mai</span></div>
+      <div class="rd"><b>Zolder</b><span>18 – 20 juin</span></div>
+      <div class="rd"><b>Zandvoort</b><span>16 – 18 juillet</span></div>
+      <div class="rd"><b>Portimão</b><span>14 – 18 octobre · ELMS</span></div>
+    </div>
+
+    <div class="q">
+      <p>« Porter les couleurs de Jules, c'est porter des valeurs de solidarité, d'entraide, de respect et d'esprit d'équipe. »</p>
+      <span>Matis Barbe · Objectif : les 24 Heures du Mans</span>
+    </div>
+
+    <p class="foot">Matis Barbe · Pilote automobile · Aix-en-Provence</p>
+  </div>
+</main>
+<div class="lb" id="lb"><img id="lbi" alt=""><button type="button" id="lbc">Fermer</button></div>
+<script>
+(function(){
+  var bk=document.getElementById("bk"),n=document.getElementById("bkn"),h="";
+  for(var i=1;i<=10;i++){var s="img/book-"+(i<10?"0":"")+i+".jpg";h+='<img src="'+s+'" alt="Book de Matis Barbe, page '+i+'" '+(i>2?'loading="lazy"':'')+'>';}
+  bk.innerHTML=h;
+  bk.addEventListener("scroll",function(){var w=bk.firstChild.getBoundingClientRect().width+10;n.textContent=(Math.min(10,Math.round(bk.scrollLeft/w)+1))+" / 10";},{passive:true});
+  var lb=document.getElementById("lb"),lbi=document.getElementById("lbi");
+  bk.addEventListener("click",function(e){if(e.target.tagName==="IMG"){lbi.src=e.target.src;lb.classList.add("on");}});
+  function close(){lb.classList.remove("on");}
+  document.getElementById("lbc").addEventListener("click",close);
+  lb.addEventListener("click",function(e){if(e.target===lb)close();});
+})();
+</script>
+</body>
+</html>
